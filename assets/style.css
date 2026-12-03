@@ -133,3 +133,13 @@ html[data-theme=brand]{--bg:#2D1D6A;--tx:#fff;--mu:#eaf0ff;--ln:rgba(255,255,255
 html[data-theme=paper] .ic{filter:invert(1)}html[data-theme=paper] a:hover .ic,html[data-theme=paper] .btn:hover .ic{filter:none}
 @media print{body{font-size:10pt;line-height:1.35}h2{margin:var(--s4) 0 var(--s2)}article{margin-bottom:var(--s3)}.ka{margin:var(--s1) 0}.hero,.intro{padding:0}}
 [hidden]{display:none!important}@media print{html.full .mt[hidden]{display:block!important}}
+
+/* Round 5: consistent buttons, sticky filters, one contact path */
+a.btn,button.btn,i.btn{margin:var(--s1) var(--s2) var(--s1) 0;min-height:40px;padding:var(--s2) var(--s4);font-weight:600;line-height:1.2;box-sizing:border-box}
+.btn.sm{min-height:34px;padding:var(--s1) var(--s3)}
+.btn,button,input,select,textarea,.lang button,.sub a,nav a,footer a,.chips a,.card a,.flt button,.card,.split .h,img,.skl{border-radius:var(--r)}.sec>summary{border-radius:0}.split .h,.split .h img{border-radius:0}.lg img,.dot,.spin{border-radius:50%}.lg img{border-radius:0}
+nav a[aria-current]{text-decoration:none}.lang{display:flex;gap:var(--s1)}
+.st{display:flex;width:fit-content;max-width:100%}.st span:last-child{min-width:0}
+#tel:empty{display:none}
+.flt.stick{position:sticky;top:var(--hh,64px);z-index:35;background:var(--hdr,var(--bg));padding:var(--s2) 0;margin:0 0 var(--s4);border-bottom:1px solid var(--ln)}
+@media(max-width:700px){.flt.stick{flex-wrap:nowrap;overflow-x:auto}.flt.stick button{flex:none}}
